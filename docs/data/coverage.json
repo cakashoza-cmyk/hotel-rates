@@ -1,0 +1,163 @@
+{
+ "cleartrip": {
+  "known": 60,
+  "unknown": 140,
+  "total": 200
+ },
+ "booking": {
+  "known": 86,
+  "unknown": 114,
+  "total": 200
+ },
+ "mmt": {
+  "known": 0,
+  "unknown": 200,
+  "total": 200
+ },
+ "layer1_city_blended": {
+  "cities_with_adr_and_occ": 20,
+  "cities_with_revpar_only_or_partial": 11,
+  "cities_unknown": 19,
+  "city_x_category_known": 0,
+  "city_x_category_total": 200
+ },
+ "layer2_city_mapped": {
+  "cities_with_any": 8
+ },
+ "both_cleartrip_booking": 57,
+ "flags_gt25pct": [
+  [
+   "New Delhi",
+   "midscale",
+   3311,
+   2262,
+   46
+  ],
+  [
+   "New Delhi",
+   "upscale",
+   6142,
+   4628,
+   33
+  ],
+  [
+   "Noida",
+   "upscale",
+   9200,
+   3632,
+   153
+  ],
+  [
+   "Mumbai",
+   "luxury",
+   17097,
+   22000,
+   29
+  ],
+  [
+   "Navi Mumbai",
+   "midscale",
+   3330,
+   4422,
+   33
+  ],
+  [
+   "Navi Mumbai",
+   "luxury",
+   15400,
+   20262,
+   32
+  ],
+  [
+   "Bengaluru",
+   "midscale",
+   3249,
+   2390,
+   36
+  ],
+  [
+   "Chennai",
+   "midscale",
+   3300,
+   2620,
+   26
+  ],
+  [
+   "Kolkata",
+   "midscale",
+   2849,
+   4018,
+   41
+  ],
+  [
+   "Ahmedabad",
+   "upscale",
+   10000,
+   6482,
+   54
+  ],
+  [
+   "Surat",
+   "midscale",
+   2736,
+   2026,
+   35
+  ],
+  [
+   "Vadodara",
+   "budget",
+   1623,
+   2433,
+   50
+  ],
+  [
+   "Rajkot",
+   "budget",
+   2294,
+   1500,
+   53
+  ],
+  [
+   "Gandhinagar",
+   "midscale",
+   3321,
+   2424,
+   37
+  ],
+  [
+   "Dwarka",
+   "budget",
+   3500,
+   1787,
+   96
+  ],
+  [
+   "Dwarka",
+   "midscale",
+   5033,
+   3231,
+   56
+  ],
+  [
+   "Jaipur",
+   "midscale",
+   3726,
+   2599,
+   43
+  ],
+  [
+   "Udaipur",
+   "midscale",
+   4469,
+   2700,
+   66
+  ],
+  [
+   "Udaipur",
+   "luxury",
+   20777,
+   16278,
+   28
+  ]
+ ]
+}

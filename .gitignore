@@ -1,0 +1,10 @@
+research/raw/
+research/reports/*.pdf
+research/reports/*.png
+research/*.png
+research/*.html
+research/*.log
+research/cap*.json
+research/ctseo/
+shots/tmp*
+__pycache__/

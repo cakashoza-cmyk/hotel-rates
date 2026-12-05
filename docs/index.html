@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Hotel Room Rates by Category — benchmark a proposal</title>
+<meta name="description" content="Pan-India map of hotel room rates by category: achieved ADR/occupancy from industry reports, listed-company disclosures and advertised asking rates — each layer shown separately.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top">
+  <div class="brand"><span class="logo">₹</span><div><h1>India Hotel Rates</h1><p>Benchmark a proposal's room rate &amp; occupancy · educational tool</p></div></div>
+  <nav class="tabs" role="tablist">
+    <button class="tab on" data-view="map">Map</button>
+    <button class="tab" data-view="table">Table</button>
+    <button class="tab" data-view="check">Check a proposal</button>
+    <button class="tab" data-view="about">Sources</button>
+  </nav>
+  <button id="theme" class="icon" title="Toggle light/dark" aria-label="Toggle theme">◐</button>
+</header>
+<section class="controls" id="controls">
+  <label>Category
+    <select id="cat">
+      <option value="budget">Budget / economy (1–2★)</option>
+      <option value="midscale" selected>Midscale (3★)</option>
+      <option value="upscale">Upscale (4★)</option>
+      <option value="luxury">Upper-upscale / Luxury (5★)</option>
+    </select></label>
+  <label>Colour map by
+    <select id="metric">
+      <option value="cleartrip">Layer 3 · Asking median (Cleartrip)</option>
+      <option value="booking">Layer 3 · Asking median (Booking.com)</option>
+      <option value="l1adr">Layer 1 · Achieved ADR, all categories (Hotelivate)</option>
+    </select></label>
+  <div class="legend" id="legend"></div>
+</section>
+<main>
+  <div id="view-map" class="view on">
+    <div class="split">
+      <div id="map" aria-label="Map of India"></div>
+      <aside id="panel" class="panel"><div class="empty"><h2>Select a city</h2><p>Click a marker to see achieved benchmarks (Layers 1–2) next to advertised asking rates (Layer 3), with sources and dates. Grey = Unknown.</p></div></aside>
+    </div>
+  </div>
+  <div id="view-table" class="view"><div class="toolbar"><input id="filter" placeholder="Filter city / state…"><button id="csv" class="btn">Download CSV</button></div><div class="tablewrap"><table id="tbl"></table></div></div>
+  <div id="view-check" class="view"><div class="card narrow" id="checkbox"></div></div>
+  <div id="view-about" class="view"><div class="card narrow" id="about"></div></div>
+</main>
+<footer>Educational benchmark only — not valuation, rating or credit advice. Figures are transcribed or collected from the sources cited; "Unknown" means no usable source, never zero. Nothing you type is stored or sent anywhere.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body></html>
