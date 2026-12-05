@@ -56,8 +56,11 @@ for f in glob.glob(f'{R}/raw/booking/*.json'):
     keyname=city[1].split(' (')[0].lower().split()[0]
     alias={'delhi':'delhi','gurugram':'gurgaon','bengaluru':'bangalore','mysuru':'mysore','thiruvananthapuram':'trivandrum'}.get(cid,keyname)
     if alias not in h1 and keyname not in h1: continue  # destination mismatch -> discard
+    if cid=='dwarka': continue  # Booking 'Dwarka' resolves to Dwarka, Delhi -> excluded (wrong destination)
+    mN=re.search(r'([\d,]+)\s+propert',d.get('h1') or '')
+    cards_in=d['cards'][:int(mN.group(1).replace(',',''))] if mN else d['cards']  # beyond N are 'nearby' extras, not the searched city
     allowed={'budget':(1,2),'midscale':(3,),'upscale':(4,),'luxury':(5,)}[k]
-    for c in d['cards']:
+    for c in cards_in:
         lab=c.get('starsLabel') or ''
         if 'stars' not in lab or 'accommodation quality' in lab or c.get('squares'): continue
         s=c.get('stars')

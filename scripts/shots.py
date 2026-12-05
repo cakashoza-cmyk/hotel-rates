@@ -7,7 +7,7 @@ async def main():
         pg=await b.new_page(viewport={'width':390,'height':844},device_scale_factor=2,is_mobile=True)
         await pg.goto(f'http://localhost:{P}/?theme=light'); await pg.wait_for_timeout(5000)
         await pg.screenshot(path='shots/mobile-light-map.png')
-        pg2=await b.new_page(viewport={'width':1440,'height':900})
+        pg2=await b.new_page(viewport={'width':1440,'height':1500})
         await pg2.goto(f'http://localhost:{P}/?theme=dark&city=surat'); await pg2.wait_for_timeout(5000)
         await pg2.screenshot(path='shots/desktop-dark-city-panel.png')
         await pg2.goto(f'http://localhost:{P}/?theme=light&view=check&city=surat'); await pg2.wait_for_timeout(1500)
